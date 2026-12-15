@@ -6,10 +6,6 @@
 
 <img src="assets/experience.svg" width="100%" alt="Experience: Infrastructure Specialist at Milli Gold; NOC and Monitoring Specialist at Flytoday; Software Support Specialist at Aien Computer Engineering" />
 
-<img src="assets/charts.svg" width="100%" alt="Charts: domain balance radar and tool proficiency bars" />
-
-<img src="assets/title-contact.svg" width="100%" alt="Contact" />
-
 <a href="https://www.linkedin.com/in/rohamhosseini2002"><img src="assets/btn-linkedin.svg" height="56" alt="LinkedIn" /></a>
 <a href="https://t.me/ROHAM08"><img src="assets/btn-telegram.svg" height="56" alt="Telegram" /></a>
 <a href="mailto:id.rohamhosseini@gmail.com"><img src="assets/btn-email.svg" height="56" alt="Email" /></a>
