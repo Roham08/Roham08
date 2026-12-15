@@ -1,7 +1,5 @@
 <img src="assets/header.svg" width="100%" alt="Roham Hosseini — Infrastructure Specialist at Milli Gold" />
 
-<img src="assets/skills.svg" width="100%" alt="Skills. Networking: MikroTik, Cisco, VLANs, inter-VLAN routing, static and dynamic routing, switching, firewalls, SSH hardening. Systems: VMware ESXi, vCenter, Windows Server, Active Directory, DNS, DHCP, Linux, VoIP, backups. Monitoring and data: PRTG, Grafana, ELK, PingPlotter, HAProxy, Microsoft SQL Server." />
-
 <a href="https://www.linkedin.com/in/rohamhosseini2002"><img src="assets/btn-linkedin.svg" height="56" alt="LinkedIn" /></a>
 <a href="https://t.me/ROHAM08"><img src="assets/btn-telegram.svg" height="56" alt="Telegram" /></a>
 <a href="mailto:id.rohamhosseini@gmail.com"><img src="assets/btn-email.svg" height="56" alt="Email" /></a>
